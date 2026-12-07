@@ -5,8 +5,8 @@ import { browserWindow } from "./window";
 import type { WebsiteSlot } from "./window";
 
 /** What edit mode frames, and which of those start selected so they can be dragged together. */
-export const FUN_EDIT_IDS = ["fun-borges-title", "fun-borges", "fun-rebord-title", "fun-rebord"];
-export const FUN_EDIT_SELECTION = ["fun-rebord-title", "fun-rebord"];
+export const FUN_EDIT_IDS = ["fun-borges-title", "fun-borges", "fun-rebord"];
+export const FUN_EDIT_SELECTION = ["fun-rebord"];
 
 /**
  * Scattered on purpose. Notes sit beside the window, never in a card.

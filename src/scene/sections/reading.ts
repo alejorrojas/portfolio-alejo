@@ -116,7 +116,6 @@ const daysLeft = (x: number, y: number): Skeleton[] => {
   ];
 };
 
-const REBORD_TITLE = "About literature from Tomás Rebord";
 const REBORD_BODY = `Literature is the most intimate form of the arts [...] you are
 there, often, with someone who is no longer here, who said
 something to you. And sometimes that something was for you.
@@ -140,29 +139,6 @@ the precise moment, justifies your existing.`;
  * Raw skeletons: `text()` would wobble the position and swap the font.
  */
 const rebord = (x: number, y: number): Skeleton[] => [
-  {
-    type: "text",
-    id: "fun-rebord-title",
-    x: x - 668.5038558559395,
-    y: y + 789.1802368779376,
-    width: 198.26926547299058,
-    height: 13.253294408269928,
-    text: REBORD_TITLE,
-    originalText: REBORD_TITLE,
-    fontSize: 10.602635526615941,
-    fontFamily: 8,
-    textAlign: "left",
-    verticalAlign: "top",
-    autoResize: false,
-    angle: 6.195814090183595,
-    strokeColor: "#ced4da",
-    backgroundColor: "transparent",
-    fillStyle: "hachure",
-    strokeWidth: 2,
-    strokeStyle: "solid",
-    roughness: 2,
-    opacity: 100,
-  },
   {
     type: "text",
     id: "fun-rebord",
